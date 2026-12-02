@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: komarung-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ADMIN_ID
+        value: "8954165704"
+      - key: ALLOW_DEV_AUTH
+        value: "false"
+      - key: BOT_TOKEN
+        sync: false
+      - key: WEBAPP_URL
+        sync: false
